@@ -1,7 +1,7 @@
 ﻿
-namespace Demo
+namespace ussd
 {
-    class Test
+    class BankUssd
     {
         public static void Main(string[] args)
         {
