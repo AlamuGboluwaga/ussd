@@ -1,0 +1,14 @@
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\bin\Debug\net9.0\MyApp.exe
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\bin\Debug\net9.0\MyApp.deps.json
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\bin\Debug\net9.0\MyApp.runtimeconfig.json
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\bin\Debug\net9.0\MyApp.dll
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\bin\Debug\net9.0\MyApp.pdb
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfoInputs.cache
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfo.cs
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.csproj.CoreCompileInputs.cache
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.dll
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\refint\MyApp.dll
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.pdb
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\MyApp.genruntimeconfig.cache
+C:\Users\gboluwaga.alamu\Desktop\dotnet\MyApp\obj\Debug\net9.0\ref\MyApp.dll
